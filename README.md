@@ -40,7 +40,7 @@ A collection of frontend projects, UI clones and experiments by [Emad Khan](http
 - Plain HTML folders: open `index.html` in a browser (or use a live-server extension)
 
 ## Author
-**Emad Khan** — [GitHub](https://github.com/emaddkhan) · [LinkedIn](https://www.linkedin.com/in/emad-khan-38046329b/)
+**Emad Khan** — [GitHub](https://github.com/emaddkhan) · [LinkedIn](https://www.linkedin.com/in/emaddkhan/)
 
 ---
 **Portfolio:** [emaddkhan.vercel.app](https://emaddkhan.vercel.app) — Emad Khan, Frontend & React Developer
